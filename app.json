@@ -1,0 +1,88 @@
+{
+  "expo": {
+    "name": "Annecreations",
+    "slug": "annecreations",
+    "version": "24.5.3",
+    "orientation": "default",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "annecreations",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "runtimeVersion": "1.0.0",
+    "extra": {
+      "API_URL": "http://10.0.2.2:5000",
+      "eas": {
+        "projectId": "9fc72b73-ce70-4c92-952c-9d97532ed77d"
+      }
+    },
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ccd88f"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.embroidery.annecreations",
+      "associatedDomains": [
+        "applinks:annecreationshb.com"
+      ],
+      "buildNumber": "1.0.0"
+    },
+    "android": {
+      "package": "com.embroidery.annecreations",
+      "versionCode": 32,
+      "jsEngine": "hermes",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "https",
+              "host": "annecreationshb.com",
+              "pathPrefix": "/"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
+    },
+    "web": {
+      "favicon": "./assets/logo.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFB729",
+          "image": "./assets/logo.png",
+          "dark": {
+            "image": "./assets/logo.png",
+            "backgroundColor": "#FFB729"
+          }
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-screen-orientation",
+        {
+          "initialOrientation": "DEFAULT"
+        }
+      ]
+    ],
+    "doctor": {
+      "reactNativeDirectoryCheck": {
+        "exclude": [
+          "react-native-razorpay"
+        ]
+      }
+    }
+  }
+}
